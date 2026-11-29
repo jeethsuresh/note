@@ -1,0 +1,73 @@
+{
+  "name": "Note",
+  "category": "Notes & command line",
+  "headline": "Plain text. Close at hand.",
+  "description": "Local-first notes with a SQLite search index, a command-line interface and an optional small synchronization server. Keep notes as text files and search them quickly.",
+  "platforms": [
+    "Command line",
+    "Optional Go server"
+  ],
+  "features": [
+    [
+      "A simple notes directory",
+      "Initialize an index, edit text notes, list entries and run full-text searches from the command line."
+    ],
+    [
+      "Optional device sync",
+      "Push and pull notes against a configured server, with merge, prefer-server, prefer-client or last-write conflict choices."
+    ],
+    [
+      "Device authentication",
+      "The sync service uses separate Ed25519 identity and device keys; a device signs its own HTTP requests."
+    ],
+    [
+      "Agent note helpers",
+      "The note ai subcommands expose list, create, edit, delete, search and trash operations for tooling."
+    ]
+  ],
+  "connections": [
+    [
+      "HTTP /v1 API",
+      "The optional noteserver stores per-user note files and supports synchronization."
+    ],
+    [
+      "Ed25519 request signatures",
+      "Device keys authenticate sync requests independently of identity keys."
+    ],
+    [
+      "CLI / note ai",
+      "Local commands and agent-oriented note operations."
+    ]
+  ],
+  "note": "The installed command can be um. Note is adapted from secureworks/note; see the repository for its upstream history and license.",
+  "accent": "#d7d3a7",
+  "evidence": [
+    "README.md"
+  ],
+  "slug": "note",
+  "repository": "https://github.com/jeethsuresh/note",
+  "canonical": "https://jeethsuresh.github.io/note/",
+  "reviewed_on": "2026-11-29",
+  "source_revision": "c45d78d4628344eb02316b5005c611f17b9ff066",
+  "store_listing": false,
+  "store_url": "https://apps.gravitas.cool",
+  "store_label": "Browse Bazaar",
+  "related": [
+    {
+      "repo": "appstore",
+      "name": "Bazaar"
+    },
+    {
+      "repo": "river",
+      "name": "River"
+    },
+    {
+      "repo": "office",
+      "name": "Office"
+    },
+    {
+      "repo": "spacetime",
+      "name": "Spacetime"
+    }
+  ]
+}

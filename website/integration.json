@@ -1,0 +1,26 @@
+{
+  "name": "Note",
+  "slug": "note",
+  "repository": "https://github.com/jeethsuresh/note",
+  "canonical": "https://jeethsuresh.github.io/note/",
+  "reviewed_on": "2026-11-29",
+  "source_revision": "c45d78d4628344eb02316b5005c611f17b9ff066",
+  "pcr_role": "none",
+  "provided_protocols": [],
+  "consumed_protocols": [],
+  "registry_api_version": null,
+  "interfaces": [
+    [
+      "HTTP /v1 API",
+      "The optional noteserver stores per-user note files and supports synchronization."
+    ],
+    [
+      "Ed25519 request signatures",
+      "Device keys authenticate sync requests independently of identity keys."
+    ],
+    [
+      "CLI / note ai",
+      "Local commands and agent-oriented note operations."
+    ]
+  ]
+}
