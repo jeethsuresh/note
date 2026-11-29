@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Local-first notes with a SQLite search index, a command-line interface and an optional small synchronization server. Keep notes as text files and search them quickly.">
+  <meta name="theme-color" content="#101b24">
+  <meta property="og:title" content="Note · Gravitas">
+  <meta property="og:description" content="Local-first notes with a SQLite search index, a command-line interface and an optional small synchronization server. Keep notes as text files and search them quickly.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jeethsuresh.github.io/note/">
+  <link rel="canonical" href="https://jeethsuresh.github.io/note/">
+  <link rel="stylesheet" href="./gravitas.css">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <title>Note · Gravitas</title>
+</head>
+<body style="--accent:#d7d3a7">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header wrap">
+  <a class="brand" href="https://gravitas.cool"><span class="brand-mark" aria-hidden="true"></span>GRAVITAS</a>
+  <nav aria-label="Page"><a href="#capabilities">Capabilities</a><a href="#protocols">Protocols</a><a href="#downloads">Get Note</a></nav>
+</header>
+<main id="main">
+  <section class="hero wrap" aria-labelledby="project-title">
+    <div class="hero-copy"><p class="eyebrow">Notes &amp; command line</p><h1 id="project-title">Note</h1><p class="headline">Plain text. Close at hand.</p><p class="lede">Local-first notes with a SQLite search index, a command-line interface and an optional small synchronization server. Keep notes as text files and search them quickly.</p><div class="actions"><a href="https://github.com/jeethsuresh/note/releases" class="button primary">GitHub Releases</a><a href="https://apps.gravitas.cool" class="button secondary">Browse Bazaar</a></div></div>
+    <div class="identity-panel"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="icon-stage"><span class="wordmark" aria-hidden="true">No</span></div><p>Notes &amp; command line<span>Part of the Gravitas collection</span></p></div>
+  </section>
+  <div class="platform-band"><div class="wrap platforms"><span class="eyebrow">Available on</span><div><span>Command line</span><span>Optional Go server</span></div></div></div>
+  <section id="capabilities" class="section wrap" aria-labelledby="capability-title">
+    <div class="section-intro"><p class="eyebrow">What you can do</p><h2 id="capability-title">Built around<br>your everyday.</h2></div><div class="feature-grid"><article class="feature"><h3>A simple notes directory</h3><p>Initialize an index, edit text notes, list entries and run full-text searches from the command line.</p></article><article class="feature"><h3>Optional device sync</h3><p>Push and pull notes against a configured server, with merge, prefer-server, prefer-client or last-write conflict choices.</p></article><article class="feature"><h3>Device authentication</h3><p>The sync service uses separate Ed25519 identity and device keys; a device signs its own HTTP requests.</p></article><article class="feature"><h3>Agent note helpers</h3><p>The note ai subcommands expose list, create, edit, delete, search and trash operations for tooling.</p></article></div>
+  </section>
+  <section class="note-section"><div class="wrap note"><span class="eyebrow">In practice</span><p>The installed command can be um. Note is adapted from secureworks/note; see the repository for its upstream history and license.</p></div></section>
+  <section id="protocols" class="section wrap protocol-section" aria-labelledby="protocol-title">
+    <div class="section-intro"><p class="eyebrow">For connected apps</p><h2 id="protocol-title">Protocols &<br>capabilities.</h2><p>How Note connects to the rest of your setup.</p></div>
+    <div class="protocol-content"><div class="registry-heading"><span class="tag">No provider declared</span><a href="./integration.json" class="">Integration manifest</a></div><h3>Protocol Capability Registry</h3><p>This project does not currently declare or register a provider protocol in the Gravitas Protocol Capability Registry. The interfaces below describe its own integrations; they are not PCR capabilities.</p><h3 class="connections-title">Project interfaces</h3><div class="table-scroll"><table><caption class="sr-only">Project interfaces and integrations</caption><tbody><tr><th scope="row">HTTP /v1 API</th><td>The optional noteserver stores per-user note files and supports synchronization.</td></tr><tr><th scope="row">Ed25519 request signatures</th><td>Device keys authenticate sync requests independently of identity keys.</td></tr><tr><th scope="row">CLI / note ai</th><td>Local commands and agent-oriented note operations.</td></tr></tbody></table></div><p class="fine"><a href="https://github.com/jeethsuresh/iam-server/blob/main/docs/protocol-registry.md" class="">Read the Gravitas PCR contract</a> · <a href="https://github.com/jeethsuresh/appstore/blob/main/protocols/appstore/1.0.0.json" class="">Authoritative appstore specification</a></p></div>
+  </section>
+  <section id="downloads" class="download-section"><div class="wrap"><p class="eyebrow">Make it yours</p><h2>Get Note.</h2><div class="download-grid"><article><h3>GitHub Releases</h3><p>Open GitHub Releases for published packages, version notes and checksums where supplied. Available assets vary by project and release.</p><a href="https://github.com/jeethsuresh/note/releases" class="button primary">View releases</a></article><article><h3>Bazaar</h3><p>Browse the Gravitas app collection. This project has no dedicated listing configured in the current Bazaar catalog.</p><a href="https://apps.gravitas.cool" class="button secondary">Browse Bazaar</a></article></div><a href="https://github.com/jeethsuresh/note" class="text-link">Explore the repository</a></div></section>
+  <section class="section wrap sources" aria-labelledby="source-title"><div><p class="eyebrow">From the source</p><h2 id="source-title">Details you can inspect.</h2><p>Capabilities reviewed on 2026-11-29, against repository revision <code>c45d78d46283</code>.</p></div><div class="source-list"><a href="https://github.com/jeethsuresh/note/blob/c45d78d4628344eb02316b5005c611f17b9ff066/README.md" class="source-link">README.md</a></div></section>
+</main>
+<footer class="wrap"><div><a class="brand" href="https://gravitas.cool">GRAVITAS</a><p>Explore more from the collection.</p></div><nav aria-label="Related projects"><a href="https://jeethsuresh.github.io/appstore/" class="related-link">Bazaar</a><a href="https://jeethsuresh.github.io/river/" class="related-link">River</a><a href="https://jeethsuresh.github.io/office/" class="related-link">Office</a><a href="https://jeethsuresh.github.io/spacetime/" class="related-link">Spacetime</a></nav><p class="footer-meta">Note · <a href="https://github.com/jeethsuresh/note" class="">Source</a> · <a href="https://apps.gravitas.cool" class="">App collection</a></p></footer>
+</body>
+</html>
